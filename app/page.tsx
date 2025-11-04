@@ -74,7 +74,7 @@ const page = () => {
         <div className="footer absolute top-182.5 w-full flex items-end justify-between">
           <div className="flags">
             <span className="text-[#b4b4b4] text-[1.5rem]">AVAILABLE IN</span>
-            <div className="flex gap-5 justify-center items-center flex-wrap">
+            <div className="flex gap-5 justify-center items-center flex-wrap mt-4">
               {countries.map((country, index) => (
                 <div key={index} className="relative group cursor-pointer">
                   {/* Flag */}
@@ -86,9 +86,9 @@ const page = () => {
 
                   {/* Popup Card */}
                   <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                    <div className="bg-gradient-to-br from-blue-900 to-indigo-800 rounded-2xl p-6 min-w-[280px] shadow-2xl">
+                    <div className="bg-gradient-to-br from-blue-900 to-indigo-800 rounded-2xl p-6 min-w-[280px] shadow-2xl relative">
                       {/* Header */}
-                      <div className="flex items-center gap-3 mb-4 pb-4 border-b border-white/20 relative">
+                      <div className="flex items-center gap-3 relative">
                         <div className="rounded-lg p-2 flex items-center justify-center relative">
                           <img
                             src="logolt.svg"
@@ -104,12 +104,12 @@ const page = () => {
                       </div>
 
                       {/* Name */}
-                      <div className="text-white font-semibold mb-3 text-base">
+                      {/* <div className="text-white font-semibold mb-3 text-base">
                         Mr. Dipendra Pathak
-                      </div>
+                      </div> */}
 
                       {/* Contact Details */}
-                      <div className="flex flex-col gap-2.5">
+                      {/* <div className="flex flex-col gap-2.5">
                         <div className="flex items-center gap-2.5 text-white text-sm">
                           <svg
                             className="w-[18px] h-[18px] opacity-80"
@@ -141,7 +141,7 @@ const page = () => {
                             {country.email}
                           </a>
                         </div>
-                      </div>
+                      </div> */}
 
                       {/* Arrow */}
                       <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[ border-t-indigo-800"></div>
